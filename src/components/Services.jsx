@@ -1,5 +1,10 @@
+import { useParams } from "react-router-dom";
 function Services() {
+  
+  const {name} = useParams()
+  
   return (
+    
     <div className="container-fluid px-4 my-5">
 
       {/* HEADER */}

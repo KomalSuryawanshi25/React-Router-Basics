@@ -10,7 +10,7 @@ function Contact() {
           <input className="form-control mb-3" placeholder="Email" />
           <textarea className="form-control mb-3" rows="4" placeholder="Message"></textarea>
 
-          <button className="btn btn-primary w-100">
+          <button className="btn btn-info w-100">
             Send Message
           </button>
 

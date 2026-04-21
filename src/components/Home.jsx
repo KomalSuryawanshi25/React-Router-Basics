@@ -1,4 +1,7 @@
+import { useNavigate } from "react-router-dom";
+
 function Home() {
+  const navigate = useNavigate();
   return (
     <div>
 
@@ -16,7 +19,7 @@ function Home() {
         <div style={{ backgroundColor: "rgba(0,0,0,0.5)", padding: "30px", borderRadius: "12px" }}>
           <h1 className="display-4 fw-bold">Explore The World 🌍</h1>
           <p className="lead">Best travel packages at affordable prices</p>
-          <button className="btn btn-warning btn-lg mt-3">
+          <button className="btn btn-warning btn-lg mt-3" onClick={() => navigate("/contact")}>
             Book Now
           </button>
         </div>
@@ -40,7 +43,7 @@ function Home() {
               <div className="card-body text-center">
                 <h5>Maldives</h5>
                 <p className="text-muted">Crystal clear water paradise</p>
-                <button className="btn btn-primary">View Details</button>
+                <button className="btn btn-primary" onClick={() => navigate("/services/maldives")}>View Details</button>
               </div>
             </div>
           </div>
@@ -56,7 +59,7 @@ function Home() {
               <div className="card-body text-center">
                 <h5>Paris</h5>
                 <p className="text-muted">City of love & lights</p>
-                <button className="btn btn-primary">View Details</button>
+                <button className="btn btn-primary" onClick={() => navigate("/services/paris")}>View Details</button>
               </div>
             </div>
           </div>
@@ -72,7 +75,9 @@ function Home() {
               <div className="card-body text-center">
                 <h5>Dubai</h5>
                 <p className="text-muted">Luxury skyscraper city</p>
-                <button className="btn btn-primary">View Details</button>
+                <button className="btn btn-primary" onClick= {() =>
+                  navigate("/services/dubai")
+                }>View Details</button>
               </div>
             </div>
           </div>
